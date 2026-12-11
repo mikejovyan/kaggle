@@ -42,9 +42,3 @@ Models ranked by test accuracy (80/20 train-test split):
 - `min_samples_split`: 17
 - `min_samples_leaf`: 3
 - `max_features`: log2
-
-## Key findings
-
-- 8 of 10 models land within 0.005 accuracy of each other (0.964–0.969), and plain Logistic Regression with zero tuning (0.968) keeps up with all of them. This problem is close to linearly separable.
-- On the private leaderboard, Random Forest (tuned), Gradient Boosting, and CatBoost — three very different models — all landed on the exact same score (0.968825). At this precision, local differences between models are basically noise.
-- Every one of the 7 features has missing values (6–10% per column), but it barely matters — every model still clears 0.96 accuracy.
