@@ -70,7 +70,7 @@ Score: both are private scores as evaluated on Kaggle — My Top is my best subm
 | [s6e2](https://www.kaggle.com/competitions/playground-series-s6e2) | [Predicting Heart Disease](data/s6/e02/) | C | ROC AUC | CB | 0.95514 | 0.95535 |
 | [s6e3](https://www.kaggle.com/competitions/playground-series-s6e3) | [Predict Customer Churn](data/s6/e03/) | C | ROC AUC | XGB | 0.91484 | 0.91856 |
 | [s6e4](https://www.kaggle.com/competitions/playground-series-s6e4) | [Predicting Irrigation Need](data/s6/e04/) | C | Bal. Acc | LGBM | 0.96237 | 0.98158 |
-| [s6e5](https://www.kaggle.com/competitions/playground-series-s6e5) | [Predicting F1 Pit Stops](data/s6/e05/) |  |  |  |  |  |
+| [s6e5](https://www.kaggle.com/competitions/playground-series-s6e5) | [Predicting F1 Pit Stops](data/s6/e05/) | C | ROC AUC | LGBM | 0.94999 | 0.95503 |
 | [s6e6](https://www.kaggle.com/competitions/playground-series-s6e6) | [Predicting Stellar Class](data/s6/e06/) |  |  |  |  |  |
 | [s6e7](https://www.kaggle.com/competitions/playground-series-s6e7) | [Predicting Student Health Risk](data/s6/e07/) |  |  |  |  |  |
 | [s6e8](https://www.kaggle.com/competitions/playground-series-s6e8) | [Predicting Smartphone Addiction](data/s6/e08/) |  |  |  |  |  |
