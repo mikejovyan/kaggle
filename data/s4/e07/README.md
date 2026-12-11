@@ -41,8 +41,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `colsample_bytree`: 0.5780
 - `min_child_weight`: 2
 - `gamma`: 2.92e-08
-
-## Key findings
-
-- At 11.5M rows, Random Forest, SVC, Gradient Boosting, and AdaBoost were all dropped from the candidate pool as "too slow" — only Logistic Regression, Decision Tree, XGBoost, LightGBM, and CatBoost were trained at all.
-- Despite a strong ROC AUC (0.881), balanced accuracy for the tuned model is only 0.554 — barely above random (0.5) once forced into a single 0/1 decision. With the target at 88/12, ROC AUC is the metric that actually reflects this model's ranking ability; accuracy and a default threshold both favor the majority class too heavily to be useful here.
