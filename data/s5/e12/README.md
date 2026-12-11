@@ -45,9 +45,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `min_child_samples`: 34
 - `reg_alpha`: 2.48e-08
 - `reg_lambda`: 2.01e-08
-
-## Key findings
-
-- Despite a full set of clinically relevant risk factors (BMI, cholesterol, blood pressure, family/cardiovascular/hypertension history), ROC AUC tops out around 0.73 — modest for a diagnosis task with this much medical signal available, and 700k rows didn't push it any higher.
-- The local test score (0.727) is noticeably higher than the Kaggle private score (0.694), a bigger gap than most episodes. The adversarial validation score (0.55) also came closer to the "distinguishable" threshold (0.6) than usual, consistent with some real train/test difference even though it didn't cross the line.
-- The target is majority-diabetes (62%) rather than the rare-disease imbalance you'd typically expect for this kind of prediction task.
