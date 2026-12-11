@@ -38,8 +38,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 **Best model configuration (AdaBoost):**
 - `n_estimators`: 307
 - `learning_rate`: 0.3934
-
-## Key findings
-
-- Same model, three different scores: 0.900 CV, 0.871 holdout, 0.90235 private. Only ~438 test rows — don't trust the local holdout here.
-- Logistic Regression beat every boosted tree by default. Worth trying first if this one comes back.
