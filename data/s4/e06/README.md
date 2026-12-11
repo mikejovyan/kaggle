@@ -44,7 +44,3 @@ Models ranked by test accuracy (80/20 train-test split):
 - `colsample_bytree`: 0.6572
 - `min_child_weight`: 1
 - `gamma`: 0.00035
-
-## Key findings
-
-- Classes here are fairly balanced (33/20/47%), with no class rare, allowing Logistic Regression (0.822) and AdaBoost (0.813) to keep up with the ensembles (0.835) instead of falling far behind.
