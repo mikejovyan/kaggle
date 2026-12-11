@@ -41,8 +41,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `colsample_bytree`: 0.6123
 - `min_child_weight`: 10
 - `gamma`: 7.78e-07
-
-## Key findings
-
-- 29 minutes tuning XGBoost moved the Kaggle private score from 0.92338 to 0.92465 — a small but real gain, worth the time here.
-- Recoding `education_level`'s rare `"Other"` value as NaN instead of its own category knocked 4 of the usual 9 candidate models (Logistic Regression, Decision Tree, AdaBoost, SVC) out of the pool, since none of them handle missing values — only tree-based models that support NaNs natively were trained.

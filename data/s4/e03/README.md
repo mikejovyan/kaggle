@@ -42,7 +42,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `colsample_bytree`: 0.8867
 - `min_child_weight`: 8
 - `gamma`: 0.08375
-
-## Key findings
-
-- This is actually a multi-label problem (a plate can have more than one defect), collapsed into a single multiclass target by picking `K_Scatch` for the 21 double-defect rows. The submission's 7 probability columns are then filled directly from that one model's softmax output (classes 1–7, skipping `No_Defect`) rather than training 7 separate binary classifiers — a neat shortcut since multi-defect rows are rare (0.1% of the data).

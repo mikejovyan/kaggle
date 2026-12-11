@@ -45,8 +45,3 @@ Models ranked by test RMSLE (80/20 train-test split):
 - `min_child_samples`: 76
 - `reg_alpha`: 3.45e-05
 - `reg_lambda`: 1.36e-08
-
-## Key findings
-
-- The actual way to find an abalone's age is to cut the shell open and count the rings under a microscope — slow and destructive. That's the whole point of this dataset: predicting age from easy-to-measure physical dimensions instead.
-- 100 rounds of tuning only moved LightGBM from 0.153 to 0.151 RMSLE, for 17 minutes of extra training time. Probably not worth repeating.

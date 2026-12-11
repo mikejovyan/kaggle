@@ -44,8 +44,3 @@ Models ranked by test Matthews correlation coefficient (80/20 train-test split):
 - `colsample_bytree`: 0.5780
 - `min_child_weight`: 2
 - `gamma`: 2.92e-08
-
-## Key findings
-
-- `veil-type` is missing in 95% of rows, and several other features (`spore-print-color`, `stem-root`, `veil-color`, `stem-surface`) are missing in 60–95%. Rather than imputing, these are kept as NaN through a dedicated "missing" category, letting tree models split on absence itself.
-- Tuning XGBoost took over an hour for just 10 Optuna trials (~6 minutes each) on this 3.1M-row dataset, and only nudged MCC from 0.982 to 0.984 — barely worth the wait.

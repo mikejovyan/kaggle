@@ -43,8 +43,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `colsample_bytree`: 0.8791
 - `min_child_weight`: 9
 - `gamma`: 2.27e-08
-
-## Key findings
-
-- Random Forest nearly matched the tuned boosting models (0.955 vs 0.958–0.959) with zero tuning, which isn't typical — the signal here seems easy enough that model choice barely matters once you're using trees.
-- 30 minutes of tuning XGBoost only moved ROC AUC from 0.958 to 0.959 — not worth repeating.

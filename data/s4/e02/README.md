@@ -45,7 +45,3 @@ Models ranked by test accuracy (80/20 train-test split):
 - `min_child_samples`: 84
 - `reg_alpha`: 1.71e-06
 - `reg_lambda`: 2.86e-07
-
-## Key findings
-
-- The 7 classes are fairly even (12–19% each), with no rare class to drag things down — balanced accuracy (0.898) tracks plain accuracy (0.908) closely for the tuned model.

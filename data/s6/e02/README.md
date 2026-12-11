@@ -42,8 +42,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `learning_rate`: 0.26140
 - `l2_leaf_reg`: 6.1993
 - `subsample`: 0.6205
-
-## Key findings
-
-- These are the same clinical fields as the classic UCI/Statlog Heart Disease dataset (`Chest pain type`, `ST depression`, `Thallium`, `Number of vessels fluro`, etc.) — a well-studied medical feature set rather than a freshly engineered one.
-- 30 trials tuning CatBoost took 29 minutes and didn't move ROC AUC at all (0.955 before and after, to 3 decimal places) — not worth repeating.

@@ -44,8 +44,3 @@ Models ranked by test log loss (80/20 train-test split):
 - `colsample_bytree`: 0.5047
 - `min_child_weight`: 10
 - `gamma`: 0.41509
-
-## Key findings
-
-- Tuning XGBoost cut the Kaggle private score from 0.46964 to 0.41623 — a real, substantial gain, unlike most other episodes where tuning barely moved the number.
-- Balanced accuracy (0.604) is far below plain accuracy (0.840) for the tuned model. The CL class is only 3% of the data, and the model is clearly struggling on it much more than the usual accuracy/balanced-accuracy gap would suggest.

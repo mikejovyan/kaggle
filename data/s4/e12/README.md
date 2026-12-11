@@ -44,9 +44,3 @@ Models ranked by test RMSLE (80/20 train-test split):
 - `min_child_samples`: 49
 - `reg_alpha`: 4.76e-07
 - `reg_lambda`: 2.86e-07
-
-## Key findings
-
-- R² never got above 0.07 for any model, even with 1.2 million rows to train on. More data didn't help — the features themselves barely predict premium amount, so the ceiling here is set by signal, not sample size.
-- `Previous Claims` and `Occupation` were missing in over 30% of rows. That's too large to be random — more likely people who genuinely have no claims or no listed job — so missingness itself was kept as a feature rather than just imputed away.
-- 20 rounds of tuning LightGBM (21 minutes) barely moved RMSLE (1.134 → 1.133). Not worth repeating on this dataset.

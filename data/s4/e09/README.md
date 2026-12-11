@@ -45,9 +45,3 @@ Models ranked by test RMSE (80/20 train-test split):
 - `min_child_samples`: 161
 - `reg_alpha`: 0.2799
 - `reg_lambda`: 1.77e-06
-
-## Key findings
-
-- This one needed far more manual feature engineering than most episodes: the free-text `engine` field had to be regex-parsed into cylinders/displacement/horsepower/turbo, and the hundreds of raw color strings needed a hand-built lookup table to map down to a dozen main colors.
-- Despite all that cleanup, R² stayed low (0.11–0.17) for every model — most of the price variance still isn't explained by these features, likely because a handful of extremely expensive listings skew the long-tailed target.
-- 50 rounds of tuning only moved LightGBM from 68,175 to 67,824 RMSE, for 13 extra minutes of training — the manual feature engineering mattered more than tuning here.

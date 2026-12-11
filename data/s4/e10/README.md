@@ -45,9 +45,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `min_child_samples`: 44
 - `reg_alpha`: 1.46e-06
 - `reg_lambda`: 1.01e-07
-
-## Key findings
-
-- The 86/14 class imbalance means accuracy (0.95) looks great but balanced accuracy is much lower (0.86) for every model. ROC AUC is the metric to trust here — raw accuracy would be misleading.
-- Tuning LightGBM (30 trials, under 2 minutes) moved ROC AUC from 0.959 to 0.961 — a real but modest gain, worth doing again if this one comes back.
-- Logistic Regression and AdaBoost both fell well behind the tree ensembles (0.896 and 0.919 vs 0.94+), suggesting the approval decision depends on feature interactions a linear model can't capture.

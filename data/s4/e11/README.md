@@ -42,9 +42,3 @@ Models ranked by test accuracy (80/20 train-test split):
 - `learning_rate`: 0.14751
 - `l2_leaf_reg`: 2.0834
 - `subsample`: 0.8466
-
-## Key findings
-
-- `Academic Pressure`, `CGPA`, and `Study Satisfaction` are missing in ~80% of rows because they only apply to students, while `Work Pressure`/`Job Satisfaction` are the professional equivalents — these are two disjoint feature sets stacked into one table, filled with 0 rather than imputed, rather than ordinary missingness.
-- 9 hours of CatBoost tuning moved accuracy from 0.939 to 0.939 (barely visible at 3 decimal places) — not worth repeating; the untuned model would have scored the same on Kaggle.
-- All 8 non-tree-based-tuned models land within 0.937–0.939 accuracy, the tightest spread seen across these episodes — even the Decision Tree only falls to 0.904, suggesting a few features carry most of the signal and the rest is marginal.

@@ -44,8 +44,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `colsample_bytree`: 0.8696
 - `min_child_weight`: 9
 - `gamma`: 2.27e-06
-
-## Key findings
-
-- 30 minutes tuning XGBoost only moved ROC AUC from 0.916 to 0.917 — not worth repeating.
-- Balanced accuracy (0.785) is well below plain accuracy (0.862). With 77% of customers not churning, the model can score well just by leaning toward "no churn".

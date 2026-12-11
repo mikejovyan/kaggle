@@ -42,8 +42,3 @@ Models ranked by test MAP@3 (80/20 train-test split):
 - `colsample_bytree`: 0.5780
 - `min_child_weight`: 2
 - `gamma`: 2.92e-08
-
-## Key findings
-
-- ROC AUC never climbs above 0.582, even for the tuned XGBoost model — the soil/crop measurements barely relate to which fertilizer was actually used, so the ceiling here is set by weak signal, not model choice or tuning.
-- Tuning XGBoost for just 10 trials took 46 minutes (2,797s) and only moved MAP@3 from 0.332 to 0.342 — a small gain for a large time cost.

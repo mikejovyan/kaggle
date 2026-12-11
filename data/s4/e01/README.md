@@ -46,7 +46,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `min_child_samples`: 166
 - `reg_alpha`: 3.29e-07
 - `reg_lambda`: 3.27e-05
-
-## Key findings
-
-- `CustomerId` and `Surname` — normally dropped as pure identifiers — are kept and target-encoded as features here, and the dataset has only 23,221 unique `CustomerId`s across 165,034 rows, so each customer appears roughly 7 times. That repetition is presumably what makes the IDs carry real signal rather than just noise.

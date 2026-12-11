@@ -42,9 +42,3 @@ Models ranked by test RMSE (80/20 train-test split):
 - `subsample`: 0.5665
 - `min_samples_split`: 13
 - `min_samples_leaf`: 8
-
-## Key findings
-
-- Every model scored almost the same (RMSE 38.9–39.1, R² near zero) regardless of approach, from Ridge to boosted trees. Brand, material, size, and the other backpack attributes barely relate to price at all — this looks like one of the "no real signal" Playground datasets.
-- Tuning Gradient Boosting for an hour (3,477s) gained almost nothing over the 90-second default run.
-- `training_extra.csv` sits in the data folder but isn't used by this notebook — only `train.csv` was loaded.
