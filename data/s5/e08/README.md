@@ -45,9 +45,3 @@ Models ranked by test ROC AUC (80/20 train-test split):
 - `min_child_samples`: 90
 - `reg_alpha`: 2.23e-06
 - `reg_lambda`: 4.9296
-
-## Key findings
-
-- `duration` (last contact length) correlates with the target at 0.52 — by far the strongest single feature here. It's also only known after the call ends, so a real-world version of this model couldn't use it to decide whether to make the call in the first place.
-- Tuning LightGBM (20 trials, ~14 minutes) gave a real lift: 0.965 → 0.969 ROC AUC, one of the bigger tuning wins across these episodes.
-- The 88/12 imbalance means balanced accuracy (0.83) is notably lower than raw accuracy (0.94) for every model — ROC AUC is the metric that actually reflects performance here.
