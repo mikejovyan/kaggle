@@ -38,9 +38,3 @@ Models ranked by test R² (80/20 train-test split):
 - `learning_rate`: 0.11595
 - `l2_leaf_reg`: 4.6188
 - `subsample`: 0.7908
-
-## Key findings
-
-- Every model, even Ridge, converged to roughly the same R² (0.85–0.87). The engineered `SumOfFeatures` column (just the row-wise sum of all inputs) seems to explain almost all of it — a strong hint this dataset was generated as a function of that sum rather than real flood dynamics.
-- Tuning CatBoost for 25 extra minutes didn't improve on the default at all (both 0.867 R²) — not worth repeating here.
-- The target only ranges from 0.285 to 0.725, which caps how high R² can realistically go no matter the model.
